@@ -1,6 +1,6 @@
-/* ===== HEADER ===== */
+
 header {
-  position: absolute; /* acompanha a página ao rolar */
+  position: absolute; 
   top: 41px;
   left: 25px;
   right: 25px;
@@ -13,12 +13,12 @@ header {
   transition: box-shadow 0.3s;
 }
 
-/* ao passar o mouse no header, a sombra cresce */
+
 header:hover {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
 }
 
-/* estampa atrás do menu */
+
 header img {
   position: absolute;
   top: 6px;
@@ -52,14 +52,14 @@ nav {
   transition: color 0.3s, transform 0.3s, border-color 0.3s;
 }
 
-/* efeito nos links: sobe, muda de cor e ganha sublinhado */
+
 .itens-navigation li:hover {
   color: var(--color-cream);
   border-bottom-color: var(--color-orange);
   transform: translateY(-3px);
 }
 
-/* ===== HERO ===== */
+
 main {
   position: relative;
   height: 740px;
@@ -153,7 +153,7 @@ main h1 {
   overflow: hidden;
 }
 
-/* lado laranja com a estampa de onça (metade direita) */
+
 .img-leopard {
   position: absolute;
   top: 0;
@@ -162,7 +162,6 @@ main h1 {
   height: 100%;
   object-fit: cover;
   background-color: var(--color-orange);
-  /* corte diagonal do design */
   clip-path: polygon(0 0, 100% 0, 100% 100%, 26% 100%);
 }
 
@@ -243,13 +242,13 @@ main h1 {
 }
 
 /* ===== SOBRE NÓS ===== */
-/* a foto do restaurante é o fundo do topo da seção */
+
 .container-aboutWe {
-  padding-top: 46vw; /* altura da foto = 46% da largura da tela (588 / 1280) */
+  padding-top: 46vw;
   background-image: url("../../image/fotoRestaurant.svg");
   background-repeat: no-repeat;
   background-position: left top;
-  background-size: 100%; /* foto vai de uma lateral à outra */
+  background-size: 100%; 
 }
 
 .container-aboutWe > div {
