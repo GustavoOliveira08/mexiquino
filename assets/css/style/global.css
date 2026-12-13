@@ -1,0 +1,87 @@
+/* ===== Fontes ===== */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap");
+
+@font-face {
+  font-family: "Cactus";
+  src: url("../../fonts/CactusRegular.otf");
+}
+
+@font-face {
+  font-family: "Tan Nimbus";
+  src: url("../../fonts/TAN-NIMBUS.ttf");
+}
+
+/* ===== Variáveis ===== */
+:root {
+  /* cores */
+  --color-red: #ee3f24;
+  --color-green: #023820;
+  --color-cream: #ffefcb;
+  --color-orange: #f9a11b;
+  --color-offwhite: #fff4e6;
+
+  /* fontes */
+  --font-title: "Tan Nimbus", serif;
+  --font-subtitle: "Cactus", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  /* tamanhos de texto (style guide) */
+  --fs-title: 50px;
+  --fs-subtitle: 35px;
+  --fs-body: 24px;
+
+  /* sombra dos cards */
+  --shadow-card: 6px 6px 4px gray;
+}
+
+/* ===== Reset ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  display: block;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+}
+
+/* ===== Página ===== */
+body {
+  background-color: var(--color-offwhite);
+  background-image: url("../../image/fundo.svg");
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover; /* cobre a página inteira, sem repetir */
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  font-weight: 700;
+  overflow-x: hidden;
+}
+
+/* Título de seção: 50px */
+h2 {
+  font-family: var(--font-title);
+  font-size: var(--fs-title);
+  font-weight: 400;
+  color: var(--color-red);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* Subtítulo: 35px */
+h3 {
+  font-family: var(--font-subtitle);
+  font-size: var(--fs-subtitle);
+  font-weight: 400;
+  color: var(--color-green);
+  text-align: center;
+}
