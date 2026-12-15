@@ -21,8 +21,10 @@ header:hover {
 
 header img {
   position: absolute;
-  top: 6px;
-  left: 70px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 1100px;
 }
 
 .header-navigation {
@@ -102,13 +104,13 @@ main h1 {
 
 .img-nachos {
   position: absolute;
-  bottom: 0;
-  right: 0;
+  bottom: -115px;
+  right: -20px;
   z-index: 3;
   width: 619px;
 }
 
-/* ===== DESTAQUES ===== */
+/* DESTAQUES */
 .section-highlight {
   padding: 50px 50px 80px;
   text-align: center;
@@ -145,7 +147,7 @@ main h1 {
   color: black;
 }
 
-/* ===== BANNER RODÍZIO ===== */
+/* BANNER RODÍZIO */
 .banner-rodizio {
   position: relative;
   height: 701px;
@@ -167,29 +169,42 @@ main h1 {
 
 .img-tacos {
   position: absolute;
-  bottom: 0;
-  right: 0;
+  bottom: -65px;
+  right: -15px;
   z-index: 3;
   width: 621px;
 }
 
 .banner-rodizio h2 {
   position: absolute;
-  top: 30px;
+  top: 50px; 
   left: 50px;
   z-index: 3;
   width: 540px;
-  padding-bottom: 36px;
-  border-bottom: 3px solid var(--color-offwhite);
+  text-align: center;
   font-family: var(--font-subtitle);
   font-size: 140px;
   line-height: 155px;
   color: var(--color-orange);
 }
 
+.banner-rodizio p {
+  position: absolute;
+  top: 535px;
+  left: 50px;
+  z-index: 3;
+  width: 540px;
+  text-align: center; 
+  font-family: var(--font-body);
+  font-size: 20px; 
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--color-offwhite);
+}
 
 
-/* ===== COMBOS ===== */
+
+/* COMBOS */
 .section-combo {
   padding: 32px 50px 107px;
   text-align: center;
@@ -241,27 +256,62 @@ main h1 {
   color: var(--color-green);
 }
 
-/* ===== SOBRE NÓS ===== */
+/* LOCALIZAÇÂO */
 
-.container-aboutWe {
-  padding-top: 46vw;
-  background-image: url("../../image/fotoRestaurant.svg");
-  background-repeat: no-repeat;
-  background-position: left top;
-  background-size: 100%; 
+.local {
+  position: relative;
+  width: 100%;
+  line-height: 0;
 }
 
-.container-aboutWe > div {
-  width: 680px;
-  margin: 80px 0 0 50px;
-  padding-bottom: 80px;
+.local img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
-.container-aboutWe h2 {
-  width: 340px;
-  text-align: left;
-  border-bottom: 2px solid var(--color-green);
+.local-info {
+  position: absolute;
+  bottom: 40px;
+  left: 50px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  line-height: 1.4;
 }
+
+.local-info p {
+  background-color: var(--color-red);
+  color: var(--color-cream);
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: 700;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.local-info button {
+  color: var(--color-offwhite);
+  color: var(--color-green);
+  padding: 10px 24px;
+  border: none;
+  border-radius: 6px;
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.local-info button:hover {
+  background-color: var(--color-orange);
+}
+
+
+/* SOBRE NÓS */
 
 .container-aboutWe p {
   margin-top: 40px;
@@ -269,6 +319,54 @@ main h1 {
   font-weight: 600;
   line-height: 2.4;
   color: var(--color-green);
+}
+
+.container-aboutWe {
+  padding: 80px 50px;
+}
+
+.container-aboutWe > div {
+  width: 100%; 
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.container-aboutWe h2 {
+  font-family: var(--font-title); 
+  width: 340px;
+  text-align: left;
+  border-bottom: 2px solid var(--color-green);
+}
+
+
+.container-aboutWe > div > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  margin-top: 40px;
+}
+
+.container-aboutWe p {
+  flex: 1;
+  margin-top: 0; 
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 2.2;
+  color: var(--color-green);
+}
+
+.img-restaurant {
+  flex-shrink: 0;
+  width: 450px;
+}
+
+.img-restaurant img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: var(--shadow-card);
+  display: block;
 }
 
 /* ===== FOOTER ===== */
